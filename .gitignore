@@ -1,0 +1,17 @@
+# Ignore a single specific file
+secret_token.txt
+
+# Ignore an entire folder and its contents (always use a trailing slash)
+node_modules/
+dist/
+
+# Ignore all files with a specific extension (e.g., all log or compiled files)
+*.log
+*.class
+
+# Ignore files inside any directory named 'temp' recursively
+**/temp/
+
+# Exception rule: Ignore all logs, EXCEPT one specific file
+*.log
+!important.log
