@@ -62,7 +62,7 @@ const EmailVerify = () => {
             />
             <form onSubmit={onSubmitHandler} className='bg-slate-900 p-8 rounded-lg shadow-lg w-96 text-sm'>
               <h1>Email Verify OTP</h1>
-              <P className='text-center mb-6 text-indigo-300' >enter the 6-digit code sent to your email id.</P>
+              <p className='text-center mb-6 text-indigo-300' >enter the 6-digit code sent to your email id.</p>
               <div className='flex justify-between mb-8'onPaste={handlePaste}>
                 {Array(6).fill(0).map((_, index)=>(
                   <input type="text" maxLength= '1' key={index} required 

@@ -5,7 +5,6 @@
 //     await mongoose.connect('${process.env.MONGODB_URL}')
 // }
 
-// export default connectDB;
 
 import mongoose from "mongoose";
 
