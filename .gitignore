@@ -4,7 +4,7 @@ secret_token.txt
 # Ignore an entire folder and its contents (always use a trailing slash)
 node_modules/
 dist/
-
+venv/
 # Ignore all files with a specific extension (e.g., all log or compiled files)
 *.log
 *.class
